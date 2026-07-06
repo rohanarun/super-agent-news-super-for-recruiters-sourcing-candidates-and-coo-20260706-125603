@@ -1,0 +1,51 @@
+{
+  "citations": [
+    {
+      "source": "blog.google",
+      "title": "Introducing computer use in Gemini 3.5 Flash",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model/"
+    },
+    {
+      "source": "Memeburn",
+      "title": "Google gives Gemini 3.5 Flash computer use for AI agents",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmotdWlXYzdiUUVaeXZQaDJkcVB5bzlfcWROWldtd2JjZXdoeEVVR0U4X3ZyZjR2cElfVXh1dXlhZG84YXlseWRDRmtlY2E2RWZ4Vno5RGp6LTRBbU04bXVDYWprOEJXaVJ1bG9jeFdMSFpmX216N1l6LXQwRW9SYk1uQk4?oc=5"
+    },
+    {
+      "source": "Search Engine Journal",
+      "title": "Google Gemini Can Now Control Your Computer. Hackers Are Already Targeting AI Agents",
+      "url": "https://www.searchenginejournal.com/google-gemini-can-now-control-your-computer-hackers-are-already-targeting-ai-agents/"
+    },
+    {
+      "source": "MIT News",
+      "title": "Q&A: What is agentic AI today, and what do we want it to be?",
+      "url": "https://news.mit.edu/2025/qa-what-agentic-ai-today-and-what-do-we-want-it-be"
+    },
+    {
+      "source": "Forbes",
+      "title": "10 Best Applicant Tracking Systems",
+      "url": "https://www.forbes.com/advisor/business/software/best-applicant-tracking-systems/"
+    },
+    {
+      "source": "HRTech Series",
+      "title": "uRecruits Launches 2.0 With Recruiter-Controlled AI Agents",
+      "url": "https://hrtechseries.com/hr-tech/ai-hr-tech/urecruits-launches-2-0-with-7-connected-hiring-capabilities-and-recruiter-controlled-ai-agents/"
+    }
+  ],
+  "design_plan": "Python RNG Execution: seed=hash('Super for recruiters sourcing candidates and coordinating interviews'+'niche_landing'+'recruiters sourcing candidates and coordinating interviews'+'2026-07-06T12:55:20.469560+00:00') -> selected architecture=workflow-command-center, typography=Cabinet Grotesk, components=[workflow-playbook-timeline, gapless-bento-grid, implementation-checklist], GSAP paradigms=[card-stacking, hover-physics]. AIDA Check: Hero captures sourcing pain, Interest via market proof, Desire via computer-use cache demos, Action via repeated CTAs. Font Selection: Cabinet Grotesk verified. Hero Math Verification: clamp sizing yields 2\u20133 lines at 1200px. Bento Density Verification: grid-auto-flow:dense present. GSAP Motion Selection: guarded card stacking + hover physics. Label Sweep & Button Check: black primary CTA, white secondary CTA verified.",
+  "generated_at": "2026-07-06T12:56:10.425740+00:00",
+  "headline": "Super for recruiters sourcing candidates and coordinating interviews",
+  "site_brief": {
+    "audience": "recruiters sourcing candidates and coordinating interviews",
+    "goal": "Create a conversion-focused landing page for this audience. Tie current market evidence to pain points, then show how Super can operate apps and reuse a computer-use cache for repeated work. Include a long-form field guide for this niche with concrete workflows, how-to steps, role-specific examples, objections, and a setup checklist.",
+    "kind": "niche_landing",
+    "queries": [
+      "recruiters sourcing candidates and coordinating interviews AI assistant",
+      "recruiters sourcing candidates and coordinating interviews personal AI agent",
+      "computer use AI agent",
+      "AI workflow automation"
+    ],
+    "slug": "super-for-recruiters-sourcing-candidates-and-coordinating",
+    "title": "Super for recruiters sourcing candidates and coordinating interviews"
+  },
+  "summary": "A premium, recruiter\u2011specific landing page showing how Super acts as a personal AI agent that operates real recruiting tools, reuses a computer-use cache for repeated sourcing and scheduling workflows, and outperforms general assistants when the work is repetitive, operational, and time\u2011critical."
+}
